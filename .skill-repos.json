@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "视频号AI短视频自动化流水线（v2），用户触发词为「做视频」「生成视频」「短视频制作」「视频混剪」。支持Mode A纯干货、Mode B剧情+科普、Mode C漫剧型三种模式自动切换。采用MiniMax Hailuo AI生成片段，FFmpeg混剪，输出适合视频号的完整视频。"
+}
